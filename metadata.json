@@ -1,0 +1,6 @@
+{
+  "name": "CellWise",
+  "description": "Offline science app for learning mitosis and meiosis using simple English, analogies, and diagrams",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

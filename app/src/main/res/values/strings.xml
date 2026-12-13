@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CellWise</string>
+    <string name="export_html_title">Save Offline HTML</string>
+    <string name="export_html_desc">Save CellWise as a single offline HTML file to open on any phone, tablet, or laptop.</string>
+    <string name="export_success">Saved CellWise.html! You can open it offline in any browser.</string>
+    <string name="export_failed">Could not save the HTML file.</string>
+</resources>
